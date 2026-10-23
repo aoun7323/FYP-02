@@ -12,3 +12,4 @@ Running log of team progress.
 - Adil: prepared base assets and set up Rigged_Character/ workspace
 - Fasih: set up media workflow for showcase renders and clips
 - [2026-10-23 06:36] chadilmansoor: Save progress on Rigged_Character.
+- [2026-10-23 08:48] chadilmansoor: Adjust Rigged_Character. assets
