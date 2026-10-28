@@ -29,3 +29,4 @@ Running log of team progress.
 - [2026-10-27 12:40] fasihawan786: Save progress on Scenes_A-E.
 - [2026-10-28 06:59] fasihawan786: Update Scenes_A-E.
 - [2026-10-28 10:33] chadilmansoor: Update project log for Rigged_Character.
+- [2026-10-28 15:12] chadilmansoor: Update project log for Rigged_Character.
