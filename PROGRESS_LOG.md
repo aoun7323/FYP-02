@@ -45,3 +45,4 @@ Running log of team progress.
 - [2026-11-02 23:37] chadilmansoor: Save progress on Rigged_Character.
 - [2026-11-03 00:49] chadilmansoor: Update project log for Rigged_Character.
 - [2026-11-03 06:53] chadilmansoor: Adjust Rigged_Character. assets
+- [2026-11-03 10:02] chadilmansoor: Adjust Rigged_Character. assets
