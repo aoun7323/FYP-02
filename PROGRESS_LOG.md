@@ -57,3 +57,4 @@ Running log of team progress.
 - [2026-11-08 01:35] fasihawan786: Save progress on Scenes_A-E.
 - [2026-11-08 03:43] fasihawan786: Adjust Scenes_A-E. setup
 - [2026-11-08 06:55] fasihawan786: Adjust Scenes_A-E. setup
+- [2026-11-09 04:28] chadilmansoor: Adjust Rigged_Character. assets
