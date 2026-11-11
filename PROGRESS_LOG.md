@@ -63,3 +63,4 @@ Running log of team progress.
 - [2026-11-10 03:12] aoun7323: Refine Environment.
 - [2026-11-10 08:49] aoun7323: Refine Environment.
 - [2026-11-10 21:56] aoun7323: Update Environment.
+- [2026-11-11 15:53] aoun7323: Adjust Environment. layout
