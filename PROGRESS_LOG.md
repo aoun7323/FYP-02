@@ -10,3 +10,4 @@ Running log of team progress.
 - Fasih: organized scene folders and planned Scenes_A-E layout
 - Aoun: organized folder structure and set up Environment/ assets
 - Adil: prepared base assets and set up Rigged_Character/ workspace
+- Fasih: set up media workflow for showcase renders and clips
