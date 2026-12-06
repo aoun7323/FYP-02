@@ -8,3 +8,4 @@ Running log of team progress.
 - Aoun: drafted initial project plan and divided responsibilities
 - Adil: reviewed character references and listed base asset needs
 - Fasih: organized scene folders and planned Scenes_A-E layout
+- Aoun: organized folder structure and set up Environment/ assets
